@@ -1,0 +1,6 @@
+cupy-cuda13x[ctk]==14.2.0
+numpy
+scipy
+pillow
+matplotlib
+pandas

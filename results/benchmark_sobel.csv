@@ -1,0 +1,6 @@
+image_name,filter,mode,cpu_time_ms,gpu_time_ms,speedup,cpu_output,gpu_output
+checkerboard.jpg,sobel,both,293.3339,27.2789,10.7531,results\images\checkerboard_sobel_cpu.png,results\images\checkerboard_sobel_gpu.png
+color_gradient.jpg,sobel,both,72.6127,11.3707,6.3859,results\images\color_gradient_sobel_cpu.png,results\images\color_gradient_sobel_gpu.png
+geometric_patterns.jpg,sobel,both,480.4615,51.9117,9.2554,results\images\geometric_patterns_sobel_cpu.png,results\images\geometric_patterns_sobel_gpu.png
+radial_waves.jpg,sobel,both,575.2506,56.3583,10.207,results\images\radial_waves_sobel_cpu.png,results\images\radial_waves_sobel_gpu.png
+textured_noise.jpg,sobel,both,269.4828,32.479,8.2971,results\images\textured_noise_sobel_cpu.png,results\images\textured_noise_sobel_gpu.png

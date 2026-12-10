@@ -1,0 +1,6 @@
+image_name,filter,mode,cpu_time_ms,gpu_time_ms,speedup,cpu_output,gpu_output
+checkerboard.jpg,blur,both,385.298,29.6256,13.0056,results\images\checkerboard_blur_cpu.png,results\images\checkerboard_blur_gpu.png
+color_gradient.jpg,blur,both,93.3383,13.7128,6.8067,results\images\color_gradient_blur_cpu.png,results\images\color_gradient_blur_gpu.png
+geometric_patterns.jpg,blur,both,595.0758,51.7981,11.4884,results\images\geometric_patterns_blur_cpu.png,results\images\geometric_patterns_blur_gpu.png
+radial_waves.jpg,blur,both,235.8006,23.2954,10.1222,results\images\radial_waves_blur_cpu.png,results\images\radial_waves_blur_gpu.png
+textured_noise.jpg,blur,both,100.3357,16.6255,6.035,results\images\textured_noise_blur_cpu.png,results\images\textured_noise_blur_gpu.png

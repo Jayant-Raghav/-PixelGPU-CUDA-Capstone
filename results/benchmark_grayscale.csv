@@ -1,0 +1,6 @@
+image_name,filter,mode,cpu_time_ms,gpu_time_ms,speedup,cpu_output,gpu_output
+checkerboard.jpg,grayscale,both,84.3786,3.7304,22.6192,results\images\checkerboard_grayscale_cpu.png,results\images\checkerboard_grayscale_gpu.png
+color_gradient.jpg,grayscale,both,37.0924,2.1941,16.9055,results\images\color_gradient_grayscale_cpu.png,results\images\color_gradient_grayscale_gpu.png
+geometric_patterns.jpg,grayscale,both,166.7234,7.9246,21.0387,results\images\geometric_patterns_grayscale_cpu.png,results\images\geometric_patterns_grayscale_gpu.png
+radial_waves.jpg,grayscale,both,67.2781,3.1102,21.6314,results\images\radial_waves_grayscale_cpu.png,results\images\radial_waves_grayscale_gpu.png
+textured_noise.jpg,grayscale,both,61.0468,3.8443,15.8798,results\images\textured_noise_grayscale_cpu.png,results\images\textured_noise_grayscale_gpu.png

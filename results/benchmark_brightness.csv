@@ -1,0 +1,6 @@
+image_name,filter,mode,cpu_time_ms,gpu_time_ms,speedup,cpu_output,gpu_output
+checkerboard.jpg,brightness,both,24.9869,8.0311,3.1113,results\images\checkerboard_brightness_cpu.png,results\images\checkerboard_brightness_gpu.png
+color_gradient.jpg,brightness,both,16.5247,3.2077,5.1516,results\images\color_gradient_brightness_cpu.png,results\images\color_gradient_brightness_gpu.png
+geometric_patterns.jpg,brightness,both,86.8904,12.6212,6.8845,results\images\geometric_patterns_brightness_cpu.png,results\images\geometric_patterns_brightness_gpu.png
+radial_waves.jpg,brightness,both,28.3291,5.0559,5.6032,results\images\radial_waves_brightness_cpu.png,results\images\radial_waves_brightness_gpu.png
+textured_noise.jpg,brightness,both,16.6901,3.6931,4.5193,results\images\textured_noise_brightness_cpu.png,results\images\textured_noise_brightness_gpu.png
